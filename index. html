@@ -31,3 +31,75 @@ img{ width: 90%; border-radius: 15px; }
 </div>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arsalan Biryani - Patna | Mughlai, Indian & Chinese</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+.top{background:#8B0000;color:white;text-align:center;padding:8px;font-size:13px}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.logo{font-size:28px;font-weight:900;color:#8B0000}
+.logo span{color:#FF8C00}
+header a{background:#8B0000;color:#fff;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:bold}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=1200');background-size:cover;background-position:center;color:white;text-align:center;padding:80px 20px}
+.hero h1{font-size:42px;line-height:1.1}
+.hero h1 span{color:#FFC107}
+.hero p{margin:15px 0;font-size:18px}
+.btn{display:inline-block;background:#FF8C00;color:white;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:5px}
+.btn2{background:#25D366}
+.cat{display:flex;gap:10px;justify-content:center;padding:20px;flex-wrap:wrap}
+.cat span{background:#FFF3E0;border:1px solid #FF8C00;padding:10px 18px;border-radius:20px;font-weight:bold;color:#8B0000}
+h2{text-align:center;margin:20px 0;color:#8B0000;font-size:28px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:15px;padding:0 15px 20px;max-width:900px;margin:auto}
+.card{border:1px solid #eee;border-radius:15px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.card img{width:100%;height:160px;object-fit:cover}
+.card div{padding:12px}
+.card h3{font-size:17px}
+.card p{color:#666;font-size:13px;margin:5px 0}
+.price{color:#8B0000;font-weight:900;font-size:18px}
+.add{float:right;background:#8B0000;color:white;border:none;padding:7px 14px;border-radius:20px}
+.about{background:#FFF8E7;padding:30px 20px;text-align:center}
+.about p{color:#555;margin-top:10px;line-height:1.6}
+footer{background:#1a1a1a;color:white;text-align:center;padding:25px 15px}
+footer a{color:#25D366;text-decoration:none;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="top">📍 Patna | ⏰ Open 11 AM - 11 PM | Free Delivery Above ₹499</div>
+<header><div class="logo">ARSALAN <span>BIRYANI</span></div><a href="https://wa.me/919999999999">Order Now</a></header>
+
+<div class="hero">
+<h1>Delicious<br><span>Mughlai, Indian & Chinese</span></h1>
+<p>Patna ka Sabse Famous Biryani - Dum wali, Khushboo wali!</p>
+<a class="btn" href="#menu">View Menu 🍽️</a>
+<a class="btn btn2" href="https://wa.me/919999999999">WhatsApp Order</a>
+</div>
+
+<div class="cat"><span>🍗 Biryani</span><span>🍛 Mughlai</span><span>🥘 Indian</span><span>🍜 Chinese</span><span>🍢 Tandoor</span></div>
+
+<h2 id="menu">🔥 Best Seller Menu</h2>
+<div class="menu">
+<div class="card"><img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600"><div><h3>Chicken Dum Biryani <button class="add">ADD +</button></h3><p>Dum wali, Raita ke saath</p><div class="price">₹249</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=600"><div><h3>Mutton Biryani <button class="add">ADD +</button></h3><p>Special Mutton, Kesar flavour</p><div class="price">₹349</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600"><div><h3>Butter Chicken + Naan <button class="add">ADD +</button></h3><p>Creamy Mughlai Special</p><div class="price">₹299</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=600"><div><h3>Hakka Noodles <button class="add">ADD +</button></h3><p>Chinese Style, Spicy</p><div class="price">₹179</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600"><div><h3>Chicken Tandoori <button class="add">ADD +</button></h3><p>Coal Tandoor, Full Plate</p><div class="price">₹279</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=600"><div><h3>Veg Fried Rice <button class="add">ADD +</button></h3><p>Fresh Veg, Chinese Tadka</p><div class="price">₹149</div></div></div>
+</div>
+
+<div class="about">
+<h2>About Arsalan Biryani Patna</h2>
+<p>30 saal se Patna ka bharosa! Asli Dum Biryani, Asli Masale. Ghar jaisa khana, Hotel jaisa swad. Ab ghar baithe order karo!</p>
+<p><b>⭐ 4.8 Rating | 5000+ Happy Customers</b></p>
+</div>
+
+<footer>
+<h3>ARSALAN BIRYANI - PATNA</h3>
+<p>📍 Main Road, Patna, Bihar<br>📞 Call: 99999 99999<br><br><a href="https://wa.me/919999999999">WhatsApp pe Order Karo →</a></p>
+<p style="margin-top:15px;color:#888">© 2026 Arsalan Biryani</p>
+</footer>
+</body>
+</html>
